@@ -17,7 +17,7 @@ public class CallableStatement4{
 	public void display() {
 		
 		try {
-			System.out.println("Retrieve Data From Customer and Address By Using CallableStatement.");
+			System.out.println("Retrieve Data From Customer and Address By Creating Procedure.");
 			Class.forName(driver);
 			Connection con = DriverManager.getConnection(DBurl, DBuname, DBpwd);
 			CallableStatement cs = con.prepareCall("{call GetCustomerAddress(?,?,?,?,?,?,?,?)}");
