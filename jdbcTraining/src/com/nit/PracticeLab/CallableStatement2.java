@@ -14,7 +14,7 @@ public class CallableStatement2 {
 	
 	void display() {
 		
-		System.out.println("Implementing Callable statement in Customer & Address");
+		System.out.println("Implementing Callable statement in Customer & Address by Creating Procedure");
 		
 		try {
 			Class.forName(driver);
