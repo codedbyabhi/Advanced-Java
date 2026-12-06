@@ -14,7 +14,7 @@ public class CallableStatement1 {
 	static String DBpwd = "luffy";
 	
 	void display(){
-		System.out.println("Using Callable Statement\n");
+		System.out.println("Using Callable Statement by Creating Procedure\n");
 		
 		try {
 			Class.forName(driver);
