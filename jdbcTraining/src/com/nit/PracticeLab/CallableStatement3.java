@@ -16,7 +16,7 @@ public class CallableStatement3 {
 	
 	void display() {
 		
-		System.out.println("Retrieve Data From Student and Course By Using CallableStatement.");
+		System.out.println("Retrieve Data From Student and Course By Creating Procedure.");
 		try {
 			Class.forName(driver);
 			Connection con=DriverManager.getConnection(DBurl, DBuname, DBpwd);
