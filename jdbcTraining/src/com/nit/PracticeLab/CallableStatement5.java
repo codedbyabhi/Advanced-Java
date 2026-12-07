@@ -16,7 +16,7 @@ public class CallableStatement5 {
 	
 	public void display() {
 		
-		System.out.println("Retrieve Data From Order and Product By Using CallableStatement.");
+		System.out.println("Retrieve Data From Order and Product By Creating Procedure.");
 		try {
 			Class.forName(driver);
 			Connection con = DriverManager.getConnection(DBurl, DBuname, DBpwd);
@@ -56,5 +56,4 @@ public class CallableStatement5 {
 		CallableStatement5 obj = new CallableStatement5();
 		obj.display();
 	}
-
 }
