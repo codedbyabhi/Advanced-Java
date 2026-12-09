@@ -82,8 +82,8 @@ public class JdbcApp6 {
 				crs.execute();
 				System.out.println("\n--- Employee Table Data ---");
 				while (crs.next()) {
-					System.out.println(crs.getString(1) + " | " + crs.getString(2) + " | " + crs.getString(3) + " | "
-							+ crs.getInt(4) + " | " + crs.getString(5));
+					System.out.println(crs.getString(1) + "  " + crs.getString(2) + "  " + crs.getString(3) + "  "
+							+ crs.getInt(4) + "  " + crs.getString(5));
 				}
 
 			} else {
