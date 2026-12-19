@@ -124,8 +124,8 @@ public class JdbcApp13 {
 	public static void main(String[] args) {
 		JdbcApp13 obj = new JdbcApp13();
 		
-		char ch = sc.next().charAt(0);
-		switch(ch){
+		int num = sc.nextInt();
+		switch(num){
 			
 		case 1 ->{obj.meth1();}
 		
