@@ -15,7 +15,7 @@ public class BookManagermentCLOB {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String dbURl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String dbUname = "ghost";
-	static String dbPwd = "your_password";
+	static String dbPwd = "your_pwd";
 
 	String sqlQuery1 = "INSERT INTO bookdetails_db (BOOK_ID, BOOK_NAME, AUTHOR_NAME, BOOK_DESCRIPTION) VALUES (?, ?, ?, ?)";
 	String sqlQuery2 = "SELECT BOOK_ID, BOOK_NAME, AUTHOR_NAME, BOOK_DESCRIPTION FROM bookdetails_db WHERE BOOK_ID = ?";
