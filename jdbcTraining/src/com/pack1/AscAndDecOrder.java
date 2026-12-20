@@ -12,7 +12,7 @@ public class AscAndDecOrder {
     String driver = "oracle.jdbc.OracleDriver";
     String DBurl = "jdbc:oracle:thin:@localhost:1521:FREE";
     String uname = "ghost";
-    String pwd = "luffy";
+    String pwd = "your_password";
 
     void Connection() {
 
