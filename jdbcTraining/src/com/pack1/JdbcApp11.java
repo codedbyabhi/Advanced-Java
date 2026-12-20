@@ -17,7 +17,7 @@ public class JdbcApp11{
 	static String driver="oracle.jdbc.OracleDriver";
 	static String dbUrl="jdbc:oracle:thin:@localhost:1521:FREE";
 	static String uName="ghost";
-	static String pwd="luffy";
+	static String pwd="your_password";
 	
 	String sqlQuery1="insert into mydata values(?,?)";
 	String sqlQuery2="select PIC_DATA from mydata where ID=?";

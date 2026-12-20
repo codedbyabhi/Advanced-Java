@@ -11,7 +11,7 @@ public class JdbcApp12 {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String dbUrl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String dbUname = "ghost";
-	static String dbPWd = "luffy";
+	static String dbPWd = "your_password";
 	Scanner sc = new Scanner(System.in);
 
 	String sqlQuery1 = "insert into emp11 values(?,?)";

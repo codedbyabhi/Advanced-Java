@@ -8,7 +8,7 @@ public class RetrieveEmployeeByJdbcRowSet {
 
 	static String Dburl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String uname = "ghost";
-	static String pwd = "luffy";
+	static String pwd = "your_password";
 
 	public void display() {
 		try {

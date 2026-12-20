@@ -11,7 +11,7 @@ public class JdbcApp8 {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String DBurl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String DBuname = "ghost";
-	static String DBpwd = "luffy";
+	static String DBpwd = "your_password";
 
 	String sqlQuery1 = "update trainseatavailability set AVAILABLE_SEATS = AVAILABLE_SEATS-1 where TRAIN_ID = ? and JOURNEY_DATE = ? and CLASS = ? and AVAILABLE_SEATS>0";
 	String sqlQuery2 = "insert into bookingdetails values(?,?,?,?,?)";

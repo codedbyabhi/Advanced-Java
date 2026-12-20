@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<title>Student Registration</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+
+body {
+	font-family: Inter, 'Segoe UI', sans-serif;
+	background: #F4F5F7;
+	min-height: 100vh;
+	display: flex;
+	flex-direction: column;
+}
+
+.header, .footer {
+	background: #1E293B;
+	color: #fff;
+	text-align: center;
+	padding: 18px;
+}
+
+.container {
+	flex: 1;
+	display: flex;
+	justify-content: center;
+	align-items: center;
+	padding: 30px 15px;
+}
+
+.card {
+	background: #fff;
+	width: 450px;
+	padding: 30px;
+	border-radius: 14px;
+	box-shadow: 0 4px 14px rgba(0, 0, 0, 0.1);
+}
+
+.row {
+	display: flex;
+	align-items: center;
+	margin-bottom: 18px;
+}
+
+.label {
+	width: 130px;
+	font-weight: 600;
+	color: #1E293B;
+}
+
+.input {
+	flex: 1;
+	padding: 10px;
+	border: 1px solid #CBD5E1;
+	border-radius: 8px;
+	font-size: 14px;
+}
+
+.input:focus {
+	outline: none;
+	border-color: #2563EB;
+}
+
+.radio-group {
+	flex: 1;
+	color: #334155;
+}
+
+.btn {
+	width: 100%;
+	padding: 12px;
+	background: #2563EB;
+	color: #fff;
+	border: none;
+	border-radius: 8px;
+	font-size: 16px;
+	font-weight: 600;
+	cursor: pointer;
+}
+
+.btn:hover {
+	background: #1D4ED8;
+}
+
+@media (max-width: 900px) {
+	.card { width: 100%; }
+	.row { flex-direction: column; align-items: flex-start; }
+	.label { margin-bottom: 6px; }
+	.input { width: 100%; }
+}
+</style>
+</head>
+<body>
+
+<div class="header"><h2>Student Registration</h2></div>
+
+<div class="container">
+<form class="card" action="StudentRegistration" method="post">
+
+	<div class="row">
+		<label class="label">👤 Name </label>
+		<input class="input" type="text" name="sname">
+	</div>
+
+	<div class="row">
+		<label class="label">🗓️ Age</label>
+		<input class="input" type="text" name="sage">
+	</div>
+
+	<div class="row">
+		<label class="label">✉️ Email ID</label>
+		<input class="input" type="text" name="email">
+	</div>
+
+	<div class="row">
+		<label class="label">🏳️‍🌈 Gender</label>
+		<div class="radio-group">
+			<input type="radio" name="gender" value="Male"> Male
+			<input type="radio" name="gender" value="Female"> Female
+		</div>
+	</div>
+
+	<div class="row">
+		<label class="label">📖 Course</label>
+		<select class="input" name="course">
+			<option value="" selected disabled>-- Select Course --</option>
+			<option value="Java">Java</option>
+			<option value="Python">Python</option>
+			<option value="C">C</option>
+		</select>
+	</div>
+
+	<div class="row">
+		<label class="label">💻 Study Mode</label>
+		<div class="radio-group">
+			<input type="radio" name="mode" value="Online"> Online
+			<input type="radio" name="mode" value="Offline"> Offline
+		</div>
+	</div>
+
+	<div class="row">
+		<label class="label">📍City</label>
+		<select class="input" name="city">
+			<option value="" selected disabled>-- Select City --</option>
+			<option value="Hyderabad">Hyderabad</option>
+			<option value="Chennai">Chennai</option>
+			<option value="Bangalore">Bangalore</option>
+			<option value="Mumbai">Mumbai</option>
+		</select>
+	</div>
+
+	<input class="btn" type="submit" value="✈️ Register Student">
+
+</form>
+</div>
+
+<div class="footer">✈Student Registration System</div>
+
+</body>
+</html>

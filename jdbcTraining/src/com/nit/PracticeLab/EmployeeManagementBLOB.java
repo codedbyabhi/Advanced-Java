@@ -14,7 +14,7 @@ public class EmployeeManagementBLOB {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String dbURl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String dbUname = "ghost";
-	static String dbPwd = "luffy";
+	static String dbPwd = "your_password";
 	
 	String sqlQuery1 = "INSERT INTO employeeprofile_db (employee_Id, employee_Name, profile_Photo) VALUES (?, ?, ?)";
 	String sqlQuery2 = "SELECT employee_Id, employee_Name, profile_Photo FROM employeeprofile_db WHERE employee_Id = ?";

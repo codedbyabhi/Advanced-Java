@@ -13,7 +13,7 @@ public class TransactionManagement {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String DBurl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String DBuname = "ghost";
-	static String DBpwd = "luffy";
+	static String DBpwd = "your_password";
 
 	String SqlQuery1 = "update bank_account set BALANCE = BALANCE-? where ACC_NO = ? and BALANCE>=?";
 	String SqlQuery2 = "update bank_account set BALANCE = BALANCE+? where ACC_NO = ? ";

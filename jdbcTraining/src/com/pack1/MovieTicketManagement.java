@@ -13,7 +13,7 @@ public class MovieTicketManagement {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String DBurl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String uName = "ghost";
-	static String pwd = "luffy";
+	static String pwd = "your_password";
 
 	// task 1 query
 	static String sqlQuery1 = "update MovieSeatAvailability set available_seats=available_seats-1 where movie_id=? and available_seats>0";

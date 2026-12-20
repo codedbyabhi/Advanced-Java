@@ -22,7 +22,7 @@ public class HospitalMedicalRecords {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String dbURl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String dbUname = "ghost";
-	static String dbPwd = "luffy";
+	static String dbPwd = "your_password";
 
 	String sqlQuery1 = "INSERT INTO PatientMedicalRecords_db (recordId, patientName, medicalReport, doctorObservation) VALUES (?, ?, ?, ?)";
 	String sqlQuery2 = "SELECT recordId, patientName, medicalReport, doctorObservation FROM PatientMedicalRecords_db WHERE recordId = ?";

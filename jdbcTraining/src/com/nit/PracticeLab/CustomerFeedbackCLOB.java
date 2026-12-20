@@ -16,7 +16,7 @@ public class CustomerFeedbackCLOB {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String dbURl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String dbUname = "ghost";
-	static String dbPwd = "luffy";
+	static String dbPwd = "your_password";
 
 	String sqlQuery1 = "INSERT INTO customerfeedback_db (FEEDBACK_ID, CUTOMERNAME, PRODUCTNAME, FEEDBACK) VALUES (?, ?, ?, ?)";
 	String sqlQuery2 = "SELECT FEEDBACK_ID, CUTOMERNAME, PRODUCTNAME, FEEDBACK FROM customerfeedback_db WHERE PRODUCTNAME = ?";

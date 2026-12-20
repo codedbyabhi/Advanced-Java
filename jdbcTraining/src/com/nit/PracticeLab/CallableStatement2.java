@@ -10,7 +10,7 @@ public class CallableStatement2 {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String DBurl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String DBuname = "ghost";
-	static String DBpwd = "luffy";
+	static String DBpwd = "your_password";
 	
 	void display() {
 		

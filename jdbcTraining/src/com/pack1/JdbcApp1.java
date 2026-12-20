@@ -9,7 +9,7 @@ public class JdbcApp1 {
 	String driver = "oracle.jdbc.OracleDriver";
 	String DBurl = "jdbc:oracle:thin:@//localhost:1521/free";
 	String uname = "ghost";
-	String pwd = "luffy";
+	String pwd = "your_password";
 
 	void connect() {
 

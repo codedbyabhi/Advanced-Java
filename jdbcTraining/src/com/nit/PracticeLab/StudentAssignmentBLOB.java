@@ -15,7 +15,7 @@ public class StudentAssignmentBLOB {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String dbURl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String dbUname = "ghost";
-	static String dbPwd = "luffy";
+	static String dbPwd = "your_password";
 	
 	String sqlQuery1 = "INSERT INTO studentassignment_db (ASSIGNMENT_ID, STUDENT_NAME, SUBJECT, ASSIGNMENT_FILE) VALUES (?, ?, ?, ?)";
 	String sqlQuery2 = "SELECT ASSIGNMENT_ID, STUDENT_NAME, SUBJECT, ASSIGNMENT_FILE FROM studentassignment_db WHERE ASSIGNMENT_ID = ?";

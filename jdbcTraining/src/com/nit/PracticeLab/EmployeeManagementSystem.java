@@ -12,7 +12,7 @@ public class EmployeeManagementSystem {
 	static String driver = "oracle.jdbc.OracleDriver";
 	static String DBurl = "jdbc:oracle:thin:@localhost:1521:FREE";
 	static String uname = "ghost";
-	static String pwd = "luffy";
+	static String pwd = "your_password";
 
 	public Connection getConn() {
 		Connection con = null;
