@@ -29,5 +29,6 @@ public class JdbcApp1 {
 	public static void main(String[] args) {
 		JdbcApp1 obj = new JdbcApp1();
 		obj.connect();
+		obj.connect();
 	}
 }
